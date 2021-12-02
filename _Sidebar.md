@@ -4,6 +4,7 @@
 * [Rubric](Rubric)
 
 # 🔍 Research
+* [React](React)
 * [Sass](Sass)
 * [React Styled Components](React-Styled-Components)
 * [Routing in React](Routing-in-React)
