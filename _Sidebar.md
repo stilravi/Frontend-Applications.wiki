@@ -9,10 +9,9 @@
 * [React Styled Components](React-Styled-Components)
 * [Routing in React](Routing-in-React)
 
-# ✏️ Oefeningen
+# ✏️ Oefeningen / Probeersels
 * [Styled Components](Styled-Components)
 * [React Routing](React-Routing)
-* [Fetch in React](Fetch-in-React)
 
 # 📊 Data visualisation
 * [Navigatie (Routing)](Navigatie)
