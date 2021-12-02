@@ -1,1 +1,1 @@
-tekst
+Na wat onderzoek gedaan te hebben ben ik zelf wat gaan proberen met Styled Components. Dit is niet super veel maar ik heb wat kleine dingen geprobeerd. Om te kijken hoe ik de Styled Components toepas ik de uiteindelijk eindopdracht verwijs ik je graag door naar [deze pagina](https://github.com/stilravi/Frontend-Applications/wiki/Pagina's) in mijn Wiki.
