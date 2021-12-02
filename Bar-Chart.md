@@ -193,6 +193,25 @@ const Chart = () => {
   }, []);
 ```
 
+<br/>
+
+Zoals te zien is aan het eind bij setD3Tools zet ik een aantal variabelen neer. Dit doe ik omdat ik wil dat deze ook buiten de useEffect aangeroepen kunnen worden aangezien D3 deze nodig heeft bij het maken van de SVG. Ik weet dat dit een redelijk omslachtige manier is om te doen maar omdat ik de code gebruikt heb van de vorige visualisatie liep ik tegen wat problemen op waar Jelle en Melvin me mee geholpen hebben om het op deze manier te doen.
+
+Aan het eind voeg ik nog de "Scales" toe en roep ik deze vervolgens aan met een Transition zodat dit er wat mooier uitziet. Dit heb ik zo gedaan: 
+
+<br/>
+
+```javascript
+ // Setting scales and color scale
+    xscale.domain([0, d3.max(shownData, (d) => d.abv)]);
+    yscale.domain(shownData.map((d) => d.name));
+    colorScale.domain([0, d3.max(shownData, (d) => d.abv)]);
+
+    // Calling scales with transition
+    g_xaxis.transition().call(xaxis);
+    g_yaxis.transition().call(yaxis);
+```
+
 
 ## Filter function
 
