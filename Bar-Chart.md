@@ -55,7 +55,64 @@ import styled from "styled-components";
 
 Als eerste importeer ik natuurlijk React en een aantal bijbehorende onderdelen. Vervolgens importeer ik natuurlijk ook D3 omdat ik hiervan gebruik ga maken bij het maken van de Bar Chart. Daarna importeer ik de useData. Dit is de Data die ik eerder met een Fetch heb binnengehaald. Als laatste importeer ik nog de styled-components zodat ik de Bar Chart ook zelf kan gaan stylen.
 
+<br/>
+
 ## Styling Bar Chart
+
+Omdat ik zelf de Bar Chart ook nog een beetje wil gaan Stylen heb ik eerst een Styled Component aangemaakt waarin ik wat elementen van de Bar Chart style. Dit heb ik op de volgende manier gedaan:
+
+<br/>
+
+```javascript
+// Styling Bar Chart
+const StyledBarChart = styled.div`
+  text {
+    font-family: "Outfit", sans-serif;
+    font-size: 12px;
+    color: #4e4e4e;
+  }
+
+  .x .tick line {
+    stroke-width: 1;
+    stroke: #d8d8d8;
+    fill: none;
+  }
+
+  .y .tick line {
+    visibility: hidden;
+  }
+
+  .axis > path {
+    stroke-width: 2;
+    stroke: #d8d8d8;
+    fill: none;
+  }
+`;
+```
+
+<br/>
+
+Ook heb ik nog een Checkbox die ik wil gaan stylen. Dit heb ik ook nog gedaan:
+
+<br/>
+
+```javascript
+// Styling Checkbox label & Input
+const StyledCheckbox = styled.label`
+  position: absolute;
+  top: 65px;
+  left: 30px;
+  font-family: "Outfit", sans-serif;
+  font-size: 16px;
+  color: #4e4e4e;
+  margin-top: 0px;
+  cursor: pointer;
+
+  input {
+    margin-right: 10px;
+  }
+`;
+```
 
 ## Creating Bar Chart
 
