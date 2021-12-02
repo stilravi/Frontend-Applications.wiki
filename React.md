@@ -75,9 +75,9 @@ Op dit moment (eerste paar dagen) snap ik nog niet heel veel van wat hier precie
 
 Verder heb ik gekeken hoe React zelf zegt dat je het beste je componenten en bestanden kan structureren. Zelf zeggen zij op hun website dat dit op twee manieren kan:
 
-### Grouping by features or routes
-
 <br/>
+
+### Grouping by features or routes
 
 ```
 common/
