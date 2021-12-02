@@ -113,6 +113,8 @@ export default About;
 
 <br/>
 
+## Title en Paragraph
+
 Zoals te zien is maak ik gebruik van de ```<Title />``` en ```<Paragraph />``` Componenten. Dit zijn Componenten die ik eigenlijk op precies dezelfde manier als hierboven gemaakt heb. Hieronder laat ik even kort zien hoe ik bijvoorbeeld het ```<Title />``` Component gemaakt heb:
 
 <br/>
