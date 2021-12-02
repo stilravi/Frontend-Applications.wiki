@@ -64,3 +64,36 @@ ReactDOM.render(
   document.getElementById('timer-example')
 );
 ```
+
+<br/>
+
+Op dit moment (eerste paar dagen) snap ik nog niet heel veel van wat hier precies staat maar daarom hebben we nog twee weken om dit te gaan leren.
+
+## Folder Structure
+
+Verder heb ik gekeken hoe React zelf zegt dat je het beste je componenten en bestanden kan structureren. Zelf zeggen zij op hun website dat dit op twee manieren kan:
+
+### Grouping by features or routes
+
+```
+common/
+  Avatar.js
+  Avatar.css
+  APIUtils.js
+  APIUtils.test.js
+feed/
+  index.js
+  Feed.js
+  Feed.css
+  FeedStory.js
+  FeedStory.test.js
+  FeedAPI.js
+profile/
+  index.js
+  Profile.js
+  ProfileHeader.js
+  ProfileHeader.css
+  ProfileAPI.js
+```
+
+### Grouping by file type
