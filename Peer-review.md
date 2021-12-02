@@ -3,3 +3,5 @@ De laatste paar dagen heb ik wat medestudenten mijn Github voor dit vak laten Pe
 ## Issue: Component mappen structuur
 
 ![](https://github.com/stilravi/Frontend-Applications/blob/main/_wiki/02-issue1.png)
+
+### Hoe heb ik dit opgelost?
