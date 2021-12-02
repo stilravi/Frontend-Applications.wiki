@@ -4,4 +4,4 @@ In dit logboek beschrijf ik per dag verschillende onderdelen zoals bijvoorbeeld 
 
 **Datum** | **Beschrijving**
 --- | ---
-Maandag:<br/> 22-11-2021 | <p><ul><li>Introductie van het vak Frontend Applications in de ochtend.</li><li>Presentatie van Angelo over React en een deel Live Coding in React.</li><li>Ik ben begonnen met React installeren en heb mijn eerste React app gemaakt.<ul><li>React heb ik geïnstalleerd  via de terminal met ```npm install react```</li></ul></li></ul></p>
+Maandag:<br/> 22-11-2021 | <p><ul><li>Introductie van het vak Frontend Applications in de ochtend.</li><li>Presentatie van Angelo over React en een deel Live Coding in React.</li><li>Ik ben begonnen met React installeren en heb mijn eerste React app gemaakt.<ul><li>React heb ik geïnstalleerd  via de terminal met ```npx create-react-app react-app```</li><li>Daarna heb ik een localhost opgezet met ```npm start``` waardoor er een localhost server wordt opgezet waar de React App te zien is.</li></ul></li></ul></p>
