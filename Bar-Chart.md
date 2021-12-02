@@ -35,6 +35,10 @@ export const useData = () => {
 ```
 
 <br/>
+
+Zoals hierboven te zien is return ik de data met ```return data;``` zodat ik de data vervolgens ergens kan gaan gebruiken als ik deze oproep.
+
+<br/>
 ## Imports
 
 ## Styling Bar Chart
