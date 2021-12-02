@@ -6,6 +6,8 @@ React Routing is iets wat niet standaard bij React zit maar het is een package d
 
 Een voorbeeld wat ik online heb gevonden waar ik wat inspiratie uit kan halen ziet er als volgt uit:
 
+<br/>
+
 ```javascript
 <Router>
       <div>
@@ -39,3 +41,7 @@ Een voorbeeld wat ik online heb gevonden waar ik wat inspiratie uit kan halen zi
       </div>
     </Router>
 ```
+
+<br/>
+
+Toen ik dit zelf ben gaan toepassen kwam ik erachter dat ```<Switch>``` niet meer in de nieuwe versie (v6) gebruikt wordt. Dit is namelijk nu ```<Routes>``` geworden. Alleen een kwestie van even de naam veranderen dus.
