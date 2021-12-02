@@ -1,0 +1,1 @@
+Omdat ik React ga gebruiken heb ik hieronder even kort en bondig onderzoek gedaan naar wat precies React is. Hieronder laat ik voornamelijk voorbeelden zien die mij op weg kunnen helpen de komende twee weken.
