@@ -114,3 +114,5 @@ Als aller laatste exporteer ik het Nav Component zodat dit gebruikt kan worden o
 ```javascript
 export default Nav;
 ```
+
+## Routing (App.js)
