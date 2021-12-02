@@ -2,7 +2,7 @@ Tijdens een van de eerste lessen werd gezegd dat er meerdere manieren zijn om Re
 
 Het voorbeeld wat Styled Components op hun website heeft is als volgt:
 
-```react
+```javascript
 const Button = styled.a`
   /* This renders the buttons above... Edit me! */
   display: inline-block;
