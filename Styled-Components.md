@@ -56,3 +56,13 @@ const Button = ({ primary, children }) => {
 ```
 
 <br/>
+
+Als allerlaatste export ik de Button zodat ik deze (net als ik hier ergens boven liet zien) kan aanroepen op de plek waar ik wil. De styling van de Styled Components wordt nu ook meegenomen natuurlijk.
+
+<br/>
+
+```javascript
+export default Button;
+```
+
+<br/>
