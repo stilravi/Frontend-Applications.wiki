@@ -1,12 +1,9 @@
 Omdat we in de lessen kort over Sass gehad hebben ben ik hier kort naar gaan kijken. Al gauw kwam ik erachter dat ik Styled Components wil gaan gebruiken maar toch heb ik hieronder even kort wat voorbeelden verzameld van hoe Sass precies werkt.
 
-<br/>
 
 ## Installing
 
 Sass kan geinstalleerd worden via NPM doormiddel van ```npm install sass```. 
-
-<br/>
 
 ## Usage
 
