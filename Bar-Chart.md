@@ -39,7 +39,21 @@ export const useData = () => {
 Zoals hierboven te zien is return ik de data met ```return data;``` zodat ik de data vervolgens ergens kan gaan gebruiken als ik deze oproep.
 
 <br/>
+
 ## Imports
+
+In het ```BarChart.js``` bestand heb ik alle code gezet die nodig is voor het maken van de uiteindelijke BarChart. Helemaal bovenin importeer ik weer alle benodigde onderdelen:
+
+<br/>
+
+```javascript
+import React, { useEffect, useState, useRef } from "react";
+import * as d3 from "d3";
+import { useData } from "./useData";
+import styled from "styled-components";
+```
+
+Als eerste importeer ik natuurlijk React en een aantal bijbehorende onderdelen. Vervolgens importeer ik natuurlijk ook D3 omdat ik hiervan gebruik ga maken bij het maken van de Bar Chart. Daarna importeer ik de useData. Dit is de Data die ik eerder met een Fetch heb binnengehaald. Als laatste importeer ik nog de styled-components zodat ik de Bar Chart ook zelf kan gaan stylen.
 
 ## Styling Bar Chart
 
