@@ -9,8 +9,8 @@
 * [React Routing](React-Routing)
 * [Fetch in React](Fetch-in-React)
 
-# Data visualisation
-* Bar Chart
+# 📊 Data visualisation
+* [Bar Chart](Bar-Chart)
 
 # ☑ Peer review
 * [Peer review](Peer-review)
