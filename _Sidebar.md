@@ -3,8 +3,11 @@
 * [De opdracht](De-opdracht)
 * [Rubric](Rubric)
 
-# 🔍 Research & Oefeningen
+# 🔍 Research
 * [Sass](Sass)
+* [React Styled Components](React-Styled-Components)
+
+# ✏️ Oefeningen
 * [Styled Components](Styled-Components)
 * [React Routing](React-Routing)
 * [Fetch in React](Fetch-in-React)
