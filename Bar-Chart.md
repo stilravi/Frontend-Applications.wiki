@@ -114,7 +114,85 @@ const StyledCheckbox = styled.label`
 `;
 ```
 
+<br/>
+
 ## Creating Bar Chart
+
+Hierna ben ik de Bar Chart gaan aanmaken met om te beginnen het volgende stuk code:
+
+<br/>
+
+```javascript
+// Creating Bar Chart
+const Chart = () => {
+  const d3Chart = useRef();
+  const apiData = useData();
+  const [shownData, setShownData] = useState();
+  const [d3Tools, setD3Tools] = useState({});
+```
+
+<br/>
+
+Met ```useRef()``` refereer ik naar de ```<svg>``` die ik onderaan dit bestand return. Zo weet React dat het om die SVG gaat en wordt die ook uiteindelijk gebruikt voor alles. Vervolgens maak ik een const genaamd ```apiData``` aan. Dit is de Data die komt uit de Fetch (useData()). Vervolgens "set" ik de apiData als "shownData". Dit doe ik omdat ik wil dat de shownData uiteindelijk de data moet zijn die uiteindelijk getoond wordt. Deze data kan veranderen omdat er dus ook gefilterd kan worden. Dan is op dat moment maar een bepaald deel te zien bijvoorbeeld .
+
+Vervolgens definieer ik in een useEffect() alle D3 elementen die nodig zijn. Dit is bijna dezelfde code die ik gebruikt heb bij de D3 visualisatie van het vorige vak. Daarom refereer ik voor verdere uitleg over deze code naar de [Wiki Pagina](https://github.com/stilravi/Frontend-Data/wiki/Final-Bar-Chart) van Frontend Data waar ik dit allemaal uitleg. Deze code ziet er trouwens als volgt uit:
+
+<br/>
+
+```javascript
+// Creating Bar Chart
+const Chart = () => {
+  const d3Chart = useRef();
+  const apiData = useData();
+  const [shownData, setShownData] = useState();
+  const [d3Tools, setD3Tools] = useState({});
+
+  // Creating useEffect for defining everything
+  useEffect(() => {
+    const margin = { top: 80, bottom: 10, left: 200, right: 20 };
+    const width = 850 - margin.left - margin.right;
+    const height = 630 - margin.top - margin.bottom;
+
+    // Creates SVG with "heigt" and "width" attribute
+    const svg = d3
+      .select(d3Chart.current)
+      .attr("width", width + margin.left + margin.right)
+      .attr("height", height + margin.top + margin.bottom);
+
+    // Creates <g> inside the <svg> with transform attribute
+    const g = svg
+      .append("g")
+      .attr("transform", `translate(${margin.left},${margin.top})`);
+
+    // Scales setup
+    const xscale = d3.scaleLinear().range([0, width]);
+    const yscale = d3.scaleBand().rangeRound([0, height]).paddingInner(0.4);
+
+    // Axis setup
+    const xaxis = d3.axisTop().scale(xscale).tickSizeOuter([0]);
+    const g_xaxis = g.append("g").attr("class", "x axis");
+    const yaxis = d3.axisLeft().scale(yscale).tickSizeOuter([0]);
+    const g_yaxis = g.append("g").attr("class", "y axis");
+
+    // Color Scale
+    const colorScale = d3
+      .scaleSequential(d3.interpolateRgb("#C6D6FF", "#3A4FCF"))
+      .domain([0, 25]);
+
+    // Setting D3Tools so they can be used outside the useEffect (i know the is a better way for doing this :) )
+    setD3Tools({
+      xscale,
+      yscale,
+      g_xaxis,
+      g_yaxis,
+      xaxis,
+      yaxis,
+      colorScale,
+      svg,
+    });
+  }, []);
+```
+
 
 ## Filter function
 
