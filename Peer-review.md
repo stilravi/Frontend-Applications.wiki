@@ -1,4 +1,6 @@
-De laatste paar dagen heb ik wat medestudenten mijn Github voor dit vak laten Peer-reviewen. Hier zijn de volgende Issues uit voort gekomen:
+De laatste paar dagen heb ik wat medestudenten mijn Github voor dit vak laten Peer-reviewen. Hier zijn een aantal issues uit voort gekomen. Deze zijn hieronder te zien. Per issue beschrijf ik wat de feedback was en vertel ik kort hoe ik dit heb opgelost.
+
+<br/>
 
 ## Issue 1: Component mappen structuur
 
