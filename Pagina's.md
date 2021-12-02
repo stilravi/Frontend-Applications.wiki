@@ -112,3 +112,34 @@ export default About;
 ```
 
 <br/>
+
+Zoals te zien is maak ik gebruik van de ```<Title />``` en ```<Paragraph />``` Componenten. Dit zijn Componenten die ik eigenlijk op precies dezelfde manier als hierboven gemaakt heb. Hieronder laat ik even kort zien hoe ik bijvoorbeeld het ```<Title />``` Component gemaakt heb:
+
+<br/>
+
+```javascript
+import React from "react";
+import styled from "styled-components";
+
+// Styling Title
+const StyledTitle = styled.h1`
+  color: red;
+  font-family: "Outfit", sans-serif;
+  font-weight: 600;
+  font-size: 1.5em;
+  color: #1b1b1b;
+  position: absolute;
+  top: 10px;
+  left: 30px;
+`;
+
+// Creating Title component
+const Title = ({ children }) => {
+  return <StyledTitle>{children}</StyledTitle>;
+};
+
+export default Title;
+
+```
+
+<br/>
