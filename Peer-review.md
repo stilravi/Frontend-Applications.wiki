@@ -28,3 +28,19 @@ Ik heb de Readme toegevoegd en bijgewerkt. In de react-app map stond blijkbaar o
 Aangezien de Wiki eerst nog redelijk leeg was en ik veel documentatie in mijn notities heb bijgehouden ben ik deze gaan plakken in de Wiki van Github en is deze nu bijna helemaal compleet 🙂.
 
 <br/>
+
+## Issue 4: Link naar online project
+
+![](https://github.com/stilravi/Frontend-Applications/blob/main/_wiki/02-issue4.png)
+
+<br/>
+
+## Issue 5: Gitignore
+
+![](https://github.com/stilravi/Frontend-Applications/blob/main/_wiki/02-issue5.png)
+
+<br/>
+
+## Issue 6: Routing
+
+![](https://github.com/stilravi/Frontend-Applications/blob/main/_wiki/02-issue6.png)
