@@ -128,6 +128,8 @@ import Nav from "./Components/Navigation/Nav";
 import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
 ```
 
+<br/>
+
 De BrowserRouter, Routes en Route van react-router-dom heb ik nodig om de navigatie uiteindelijk werkend te krijgen in mijn applicatie. Verder importeer ik natuurlijk de Home, About en Nav omdat deze ook gebruikt moeten worden.
 
 Vervolgens heeft React al een functie genaamd App aangemaakt waarin ik de Routing kan gaan zetten. Dit heb ik op de volgende manier gedaan:
@@ -151,3 +153,16 @@ function App() {
 }
 ```
 
+<br/>
+
+Het overkoepelende ```<Router>``` element is nodig om de ```<Routes>``` en ```<Route>``` te laten werken. Met het ```<Route>``` element geef ik aan naar welk Component de Route moet gaan als hij die Route aanklikt. In dit geval: ```javascript<Route path="/about" element={<About />} />``` gaat de route "/about" dus naar het About Component wat precies is wat ik wil.
+
+Verder laat ik boven de ```<Routes>``` nog het ```<Nav />``` component in zodat de Navigatie met bijbehorende links hier uiteindelijk komen te staan. Als laatste exporteer ik natuurlijk de App zodat deze uiteindelijk in de index.js ingeladen kan worden:
+
+<br/>
+
+```javascript
+export default App;
+```
+
+<br/>
