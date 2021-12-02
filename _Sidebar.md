@@ -8,7 +8,6 @@
 * [Sass](Sass)
 * [React Styled Components](React-Styled-Components)
 * [Routing in React](Routing-in-React)
-* [Fetch API in React](Fetch-API-in-React)
 
 # ✏️ Oefeningen
 * [Styled Components](Styled-Components)
