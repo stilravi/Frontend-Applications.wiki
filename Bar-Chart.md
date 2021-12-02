@@ -216,6 +216,8 @@ Aan het eind voeg ik nog de "Scales" toe en roep ik deze vervolgens aan met een 
 
 Vervolgens Select ik de "group" in de "svg" en voeg ik daar de data en benodigde attributen toe:
 
+<br/>
+
 ```javascript
 svg
   .select("g")
@@ -229,6 +231,55 @@ svg
   .attr("fill", (d, i) => colorScale(d.abv));
 ```
 
+<br/>
+
 ## Filter function
 
-## Rendering Bar Chart
+Ook heb ik nog een Filter functie toegevoegd. Deze functie kijkt of de Checkbox ge-checked is en laat vervolgens alleen de biertjes zien die onder de 8% alcohol hebben. Als die checkbox niet ge-checked is laat hij gewoon de normale data zien. Dit is het volgende stukje code:
+
+<br/>
+
+```javascript
+// Function for filtering beers under 8% alcohol
+const handleInputChange = (event) => {
+  console.log(event.currentTarget.checked);
+  if (event.currentTarget.checked) {
+    setShownData(apiData.filter((d) => d.abv < 8));
+  } else {
+    setShownData(apiData);
+  }
+};
+```
+
+<br/>
+
+## Returning Bar Chart
+
+Aan het eind moet de Bar Chart natuurlijk ook ge-returned en geëxporteerd worden zodat deze vervolgens in de ```Home.js``` aangeroepen kan worden. Dit doe ik met het volgende stuk code:
+
+<br/>
+
+```javascript
+  return (
+    <StyledBarChart>
+      <StyledCheckbox>
+        <input
+          type="checkbox"
+          name="beers"
+          value="1"
+          id="filter-beers-only"
+          onChange={handleInputChange}
+        />
+        Only show beers under 8% alcohol
+      </StyledCheckbox>
+      <svg ref={d3Chart}></svg>
+    </StyledBarChart>
+  );
+};
+
+export default Chart;
+```
+
+<br/>
+
+Hierboven is goed te zien dat ik de Styled Components genaamd ```<StyledBarChart>``` en ```<StyledCheckbox>``` toe pas. Hierdoor ziet de Bar Chart er uiteindelijk wat mooier uit. Aan het eind exporteer ik de Chart natuurlijk weer.
