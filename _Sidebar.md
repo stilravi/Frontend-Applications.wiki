@@ -9,7 +9,7 @@
 * [React Styled Components](React-Styled-Components)
 * [Routing in React](Routing-in-React)
 
-# ✏️ Oefeningen / Probeersels
+# ✏️ Probeersels
 * [Styled Components](Styled-Components)
 * [React Routing](React-Routing)
 
