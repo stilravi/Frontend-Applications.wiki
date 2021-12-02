@@ -6,3 +6,14 @@ De laatste paar dagen heb ik wat medestudenten mijn Github voor dit vak laten Pe
 
 ### Hoe heb ik dit opgelost?
 Ik heb een logischere indeling qua componenten en mappen aangemaakt waardoor het voor mezelf en voor andere nu een iets overzichtelijker en logischer is.
+
+<br/>
+
+## Issue 2: Readme toevoegen
+
+![](https://github.com/stilravi/Frontend-Applications/blob/main/_wiki/02-issue2.png)
+
+### Hoe heb ik dit opgelost?
+Ik heb de Readme toegevoegd en bijgewerkt en heb de 2e Readme die binnen de Map stond uiteindelijk verwijderd.
+
+<br/>
