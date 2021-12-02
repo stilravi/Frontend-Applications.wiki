@@ -69,11 +69,15 @@ ReactDOM.render(
 
 Op dit moment (eerste paar dagen) snap ik nog niet heel veel van wat hier precies staat maar daarom hebben we nog twee weken om dit te gaan leren.
 
+<br/>
+
 ## Folder Structure
 
 Verder heb ik gekeken hoe React zelf zegt dat je het beste je componenten en bestanden kan structureren. Zelf zeggen zij op hun website dat dit op twee manieren kan:
 
 ### Grouping by features or routes
+
+<br/>
 
 ```
 common/
@@ -96,4 +100,24 @@ profile/
   ProfileAPI.js
 ```
 
+<br/>
+
 ### Grouping by file type
+
+```
+api/
+  APIUtils.js
+  APIUtils.test.js
+  ProfileAPI.js
+  UserAPI.js
+components/
+  Avatar.js
+  Avatar.css
+  Feed.js
+  Feed.css
+  FeedStory.js
+  FeedStory.test.js
+  Profile.js
+  ProfileHeader.js
+  ProfileHeader.css
+```
