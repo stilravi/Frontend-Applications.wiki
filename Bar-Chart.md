@@ -212,6 +212,22 @@ Aan het eind voeg ik nog de "Scales" toe en roep ik deze vervolgens aan met een 
     g_yaxis.transition().call(yaxis);
 ```
 
+<br/>
+
+Vervolgens Select ik de "group" in de "svg" en voeg ik daar de data en benodigde attributen toe:
+
+```javascript
+svg
+  .select("g")
+  .selectAll("rect")
+  .data(shownData, (d) => d.name)
+  .join("rect")
+  .transition()
+  .attr("height", yscale.bandwidth())
+  .attr("width", (d) => xscale(d.abv))
+  .attr("y", (d) => yscale(d.name))
+  .attr("fill", (d, i) => colorScale(d.abv));
+```
 
 ## Filter function
 
