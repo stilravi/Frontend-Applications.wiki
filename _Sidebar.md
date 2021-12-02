@@ -16,6 +16,7 @@
 * [Fetch in React](Fetch-in-React)
 
 # 📊 Data visualisation
+* [Navigatie (Routing)](Navigatie)
 * [Bar Chart](Bar-Chart)
 
 # ☑ Peer review
