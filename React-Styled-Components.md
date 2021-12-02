@@ -2,6 +2,8 @@ Tijdens een van de eerste lessen werd gezegd dat er meerdere manieren zijn om Re
 
 Het voorbeeld wat Styled Components op hun website heeft is als volgt:
 
+<br/>
+
 ```javascript
 const Button = styled.a`
   /* This renders the buttons above... Edit me! */
@@ -40,6 +42,8 @@ render(
   </div>
 )
 ```
+
+<br/>
 
 Dit is zeker een manier om het te gebruiken maar al snel kwam ik er wel achter dat Styled Components op veel verschillende manieren te gebruiken is. Uiteindelijk komt het natuurlijk op hetzelfde neer maar in veel verschillende Tutorials zag ik dat iedereen het weer een beetje anders gebruikt had.
 
