@@ -116,3 +116,5 @@ export default Nav;
 ```
 
 ## Routing (App.js)
+
+Nadat ik in de Nav.js de Navigatie links en Styling heb aangemaakt moet er vervolgens nog in de App.js de Routing aangegeven worden.
