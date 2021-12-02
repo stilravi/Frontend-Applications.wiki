@@ -17,3 +17,12 @@ Ik heb een logischere indeling qua componenten en mappen aangemaakt waardoor het
 Ik heb de Readme toegevoegd en bijgewerkt. In de react-app map stond blijkbaar ook nog een Readme.md die ik niet gebruik dus deze heb ik uiteindelijk definitief verwijderd.
 
 <br/>
+
+## Issue 3: Wiki bijwerken
+
+![](https://github.com/stilravi/Frontend-Applications/blob/main/_wiki/02-issue3.png)
+
+### Hoe heb ik dit opgelost?
+Aangezien de Wiki eerst nog redelijk leeg was en ik veel documentatie in mijn notities heb bijgehouden ben ik deze gaan plakken in de Wiki van Github en is deze nu bijna helemaal compleet 🙂.
+
+<br/>
