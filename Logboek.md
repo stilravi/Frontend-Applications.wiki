@@ -4,4 +4,4 @@ In dit logboek beschrijf ik per dag verschillende onderdelen zoals bijvoorbeeld 
 
 **Datum** | **Beschrijving**
 --- | ---
-Maandag:<br/> 08-11-2021 | <p><ul><li>Introductie van Vincent over Frontend Data en presentatie.</li><li>Uitleg gekregen over SVG's en D3js.</li><li>Oefeningen gedaan met SVG om door te hebben hoe SVG's precies werken en wat je er allemaal mee kan. Deze oefeningen zijn te vinden op de [SVG oefeningen](SVG-Uitproberen) pagina.</li><li>Nieuwe Github Repo aangemaakt voor het vak Frontend Data en Logboek aangemaakt en deze up to date houden.</li></ul></p>
+Maandag:<br/> 22-11-2021 | <p><ul><li>Introductie van het vak Frontend Applications in de ochtend.</li><li>Presentatie van Angelo over React en een deel Live Coding in React.</li><li>Ik ben begonnen met React installeren en heb mijn eerste React app gemaakt.<ul><li>Test</li></ul></li></ul></p>
