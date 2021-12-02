@@ -14,6 +14,6 @@ Ik heb een logischere indeling qua componenten en mappen aangemaakt waardoor het
 ![](https://github.com/stilravi/Frontend-Applications/blob/main/_wiki/02-issue2.png)
 
 ### Hoe heb ik dit opgelost?
-Ik heb de Readme toegevoegd en bijgewerkt en heb de 2e Readme die binnen de Map stond uiteindelijk verwijderd.
+Ik heb de Readme toegevoegd en bijgewerkt. In de react-app map stond blijkbaar ook nog een Readme.md die ik niet gebruik dus deze heb ik uiteindelijk definitief verwijderd.
 
 <br/>
