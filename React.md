@@ -121,3 +121,7 @@ components/
   ProfileHeader.js
   ProfileHeader.css
 ```
+
+<br/>
+
+Ik ga zelf even kijken de komende dagen / week hoe ik het ongeveer ga structureren maar ik wil wel een duidelijke structuur toepassen waardoor het erg overzichtelijk blijft.
