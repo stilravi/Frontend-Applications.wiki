@@ -13,7 +13,7 @@ Dit is de Wiki Documentatie van de afgelopen twee weken van het vak Frontend App
 * [Routing in React](Routing-in-React)
 * [Fetch API in React](Fetch-API-in-React)
 
-# ✏️ Oefeningen
+# ✏️ Probeersels
 * [Styled Components](Styled-Components)
 * [React Routing](React-Routing)
 * [Fetch in React](Fetch-in-React)
