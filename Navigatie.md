@@ -117,4 +117,37 @@ export default Nav;
 
 ## Routing (App.js)
 
-Nadat ik in de Nav.js de Navigatie links en Styling heb aangemaakt moet er vervolgens nog in de App.js de Routing aangegeven worden.
+Nadat ik in de Nav.js de Navigatie links en Styling heb aangemaakt moet er vervolgens nog in de App.js de Routing aangegeven worden. Als eerste importeer ik weer in dit bestand de benodigde onderdelen:
+
+<br/>
+
+```javascript
+import Home from "./Components/Pages/Home";
+import About from "./Components/Pages/About";
+import Nav from "./Components/Navigation/Nav";
+import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+```
+
+De BrowserRouter, Routes en Route van react-router-dom heb ik nodig om de navigatie uiteindelijk werkend te krijgen in mijn applicatie. Verder importeer ik natuurlijk de Home, About en Nav omdat deze ook gebruikt moeten worden.
+
+Vervolgens heeft React al een functie genaamd App aangemaakt waarin ik de Routing kan gaan zetten. Dit heb ik op de volgende manier gedaan:
+
+<br/>
+
+```javascript
+function App() {
+  return (
+    // Using Router for navigation inside the App
+    <Router>
+      <div className="App">
+        <Nav />
+        <Routes>
+          <Route path="/" exact element={<Home />} />
+          <Route path="/about" element={<About />} />
+        </Routes>
+      </div>
+    </Router>
+  );
+}
+```
+
