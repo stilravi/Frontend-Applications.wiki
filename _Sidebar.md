@@ -17,6 +17,7 @@
 
 # 📊 Data visualisation
 * [Navigatie (Routing)](Navigatie)
+* [Pagina's](Pagina's)
 * [Bar Chart](Bar-Chart)
 
 # ☑ Peer review
