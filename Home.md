@@ -11,12 +11,10 @@ Dit is de Wiki Documentatie van de afgelopen twee weken van het vak Frontend App
 * [Sass](Sass)
 * [React Styled Components](React-Styled-Components)
 * [Routing in React](Routing-in-React)
-* [Fetch API in React](Fetch-API-in-React)
 
 # ✏️ Probeersels
 * [Styled Components](Styled-Components)
 * [React Routing](React-Routing)
-* [Fetch in React](Fetch-in-React)
 
 # 📊 Data visualisation
 * [Navigatie (Routing)](Navigatie)
